@@ -8,7 +8,7 @@ I like figuring out how things work, from the way an app feels on a phone to how
 
 I'm open to internships, junior developer roles, and collaborations.
 
-[![Portfolio](assets/portfolio.svg)](https://portfolio-bice-two-mthjewgf6y.vercel.app/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/james-carl-enquig-a6932843b/) [![Email](assets/email.svg)](mailto:jamescarlenquig26@gmail.com)
+[![Portfolio](assets/portfolio.svg)](https://jamescarl-portfolio.vercel.app/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/james-carl-enquig-a6932843b/) [![Email](assets/email.svg)](mailto:jamescarlenquig26@gmail.com)
 
 ## Selected projects
 
