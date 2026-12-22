@@ -1,26 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330">
-<title>James Carl Enquig — BSIT, Trinidad Municipal College</title>
-<defs>
- <linearGradient id="wine" x2="1" y2=".35"><stop stop-color="#370514"/><stop offset=".64" stop-color="#800000"/><stop offset="1" stop-color="#450919"/></linearGradient>
- <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#ffe7bf" opacity=".18"/></pattern>
- <path id="spark" d="M0-12Q1-1 12 0Q1 1 0 12Q-1 1-12 0Q-1-1 0-12" fill="#fadc99"/>
-</defs>
-<rect width="1200" height="330" rx="22" fill="url(#wine)"/>
-<rect x="14" y="14" width="1172" height="302" rx="13" stroke="#edc783" stroke-opacity=".45" fill="none"/>
-<rect x="720" y="18" width="457" height="290" fill="url(#dots)"/>
-<g font-family="Arial, sans-serif" fill="#fff9ee">
- <text x="68" y="87" font-size="21" font-weight="bold" letter-spacing="4" fill="#ffda93">BSIT  /  TRINIDAD MUNICIPAL COLLEGE</text>
- <text x="64" y="176" font-size="74" font-weight="bold" letter-spacing="-3">James Carl Enquig</text>
- <path stroke="#f2cd82" stroke-width="3" d="M70 225h49"/>
- <text x="140" y="234" font-size="29">Aspiring web &amp; mobile developer</text>
-</g>
-<g transform="translate(962 165)">
- <g fill="none" stroke="#f4ca83">
-  <circle r="127" opacity=".4"/><circle r="116" stroke-dasharray="1 8" stroke-width="4"/>
-  <path d="M-78-66L0-92 78-66V0Q78 59 0 99Q-78 59-78 0Z" stroke-width="3" fill="#540819"/>
-  <path d="M-100 0H-160l-40-40h-55M100 0h55l39 39h23M-109 25h-51l-31 31h-31M109-25h48l34-34h26" opacity=".65"/>
- </g>
- <g fill="#ffdc97"><circle cx="-255" cy="-40" r="4"/><circle cx="-222" cy="56" r="4"/><circle cx="217" cy="39" r="4"/><circle cx="217" cy="-59" r="4"/></g>
- <path d="M-52-31H-12V9Q-12 41-46 25L-52 19M51-22Q10-50 10 0T51 22" stroke="#ffe1a3" stroke-width="10" fill="none"/>
- <use href="#spark" y="-60"/><use href="#spark" y="62"/><use href="#spark" x="90" y="-90"/><use href="#spark" x="-90" y="90"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="304" viewBox="0 0 1080 304">
+  <title>James Carl Enquig — BSIT, Trinidad Municipal College</title>
+  <defs>
+    <linearGradient id="maroon" x2="1" y2=".32">
+      <stop stop-color="#390714"/><stop offset=".66" stop-color="#800000"/><stop offset="1" stop-color="#540719"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1080" height="304" rx="22"/></clipPath>
+
+    <path id="star" d="M0-14 Q1-1 14 0 Q1 1 0 14 Q-1 1-14 0 Q-1-1 0-14" fill="#ffdc9e"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes glow {50%{opacity:.45}}
+      #star {animation:glow 2s ease-in-out 2}
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="304" fill="url(#maroon)"/>
+    <g transform="translate(893 152)">
+      <g fill="none" stroke="#f2b775" stroke-opacity=".27">
+        <ellipse rx="132" ry="211" transform="rotate(0)"/>
+        <ellipse rx="132" ry="211" transform="rotate(7.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(15)"/>
+        <ellipse rx="132" ry="211" transform="rotate(22.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(30)"/>
+        <ellipse rx="132" ry="211" transform="rotate(37.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(45)"/>
+        <ellipse rx="132" ry="211" transform="rotate(52.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(60)"/>
+        <ellipse rx="132" ry="211" transform="rotate(67.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(75)"/>
+        <ellipse rx="132" ry="211" transform="rotate(82.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(90)"/>
+        <ellipse rx="132" ry="211" transform="rotate(97.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(105)"/>
+        <ellipse rx="132" ry="211" transform="rotate(112.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(120)"/>
+        <ellipse rx="132" ry="211" transform="rotate(127.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(135)"/>
+        <ellipse rx="132" ry="211" transform="rotate(142.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(150)"/>
+        <ellipse rx="132" ry="211" transform="rotate(157.5)"/>
+        <ellipse rx="132" ry="211" transform="rotate(165)"/>
+        <ellipse rx="132" ry="211" transform="rotate(172.5)"/>
+      </g>
+      <circle r="113" fill="#52091a" stroke="#ecbe80" stroke-width="2"/>
+      <circle r="103" stroke="#ecbe80" stroke-dasharray="1 7" stroke-width="3" fill="none"/>
+      <use href="#star" y="-73"/><use href="#star" y="73"/>
+      <text y="31" text-anchor="middle" font-family="Georgia,serif" font-size="98" fill="#ffe5b1">JC</text>
+    </g>
+    <g fill="#ffda9b" font-family="Arial,sans-serif">
+      <text x="56" y="78" font-size="22" font-weight="bold" letter-spacing="2.5">BSIT  /  TRINIDAD MUNICIPAL COLLEGE</text>
+      <text x="52" y="173" font-family="Georgia,serif" font-size="76" letter-spacing="-2" fill="#fff8eb">James Carl Enquig</text>
+      <text x="56" y="233" font-size="30">Aspiring web &amp; mobile developer</text>
+    </g>
+  </g>
+</svg>
