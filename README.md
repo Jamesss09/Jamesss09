@@ -1,6 +1,6 @@
 ![James Carl Enquig, aspiring web and mobile developer studying BSIT at Trinidad Municipal College](assets/hero.svg)
 
-![Building web apps, mobile tools and computer vision systems](assets/typing.svg)
+![Building web, systems, mobile and mobile tools ](assets/typing.svg)
 
 ## Hi, I'm James
 
@@ -28,4 +28,4 @@ I use **React Native and Expo** for mobile apps, **React and Laravel** for web d
 
 I'm open to internships, junior developer roles and collaborations.
 
-[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/james-carl-enquig-a6932843b/) [![Portfolio](assets/portfolio.svg)](https://portfolio-bice-two-mthjewgf6y.vercel.app/) [![Email](assets/email.svg)](mailto:jamescarlenquig26@gmail.com)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/james-carl-enquig-a6932843b/) [![Portfolio](assets/portfolio.svg)](https://jamescarl-portfolio.vercel.app/) [![Email](assets/email.svg)](mailto:jamescarlenquig26@gmail.com)
