@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="66" viewBox="0 0 940 66">
+<title>Building web apps, mobile tools and computer vision systems</title>
+<style>@keyframes type{from{width:0}to{width:830px}}#line{animation:type 3s steps(58) both}@media(prefers-reduced-motion:reduce){#line{animation:none}}</style>
+<clipPath id="clip"><rect id="line" width="830" height="66" x="70"/></clipPath>
+<rect width="940" height="66" rx="10" fill="#270b16"/>
+<text x="35" y="41" font-family="monospace" font-size="23" fill="#ffce81">&gt;</text>
+<text x="70" y="41" font-family="monospace" font-size="23" fill="#ffe4dc" clip-path="url(#clip)">Building web apps, mobile tools and computer vision systems</text></svg>
